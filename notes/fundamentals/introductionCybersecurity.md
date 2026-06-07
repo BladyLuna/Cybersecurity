@@ -1,3 +1,11 @@
+#                                           Certificacion
+https://www.credly.com/badges/d6bbadb4-5bbb-498e-a87f-65fadfdca8b0/public_url
+<p align="center">
+  <a href="https://www.credly.com/badges/d6bbadb4-5bbb-498e-a87f-65fadfdca8b0/public_url" target="_blank">
+    <img src="img/introduction-to-cybersecurity.png" width="150" alt="Cybersecurity Badge">
+  </a>
+</p>
+
 # 1 ¿Qué es la Ciberseguridad?
 
 La ciberseguridad es el esfuerzo continuo para proteger a las personas, las organizaciones y los gobiernos de lPara impactar la infraestructura de otra naciónos ataques digitales mediante la protección de los sistemas y datos en red contra el uso o daño no autorizados.
